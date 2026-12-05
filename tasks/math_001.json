@@ -1,0 +1,12 @@
+{
+    "type": "choice",
+    "difficulty": "easy",
+    "topic": "math",
+    "question": "2 + 2 * 2 = ?",
+    "imageUrl": "",
+    "options": ["20", "0", "4", "6"],
+    "answers": ["6"],
+    "answerPatterns": [],
+    "tolerance": 0,
+    "explanation": "сначала умножение"
+}
