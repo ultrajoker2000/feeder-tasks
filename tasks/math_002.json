@@ -1,0 +1,12 @@
+{
+    "type": "choice",
+    "difficulty": "easy",
+    "topic": "math",
+    "question": "корень из 400?",
+    "imageUrl": "",
+    "options": ["20", "14", "2", "10"],
+    "answers": ["20"],
+    "answerPatterns": [],
+    "tolerance": 0,
+    "explanation": "таблица квадратов"
+}

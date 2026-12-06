@@ -1,0 +1,12 @@
+{
+    "type": "text",
+    "difficulty": "medium",
+    "topic": "logic",
+    "question": "сколько букв 'а' в слове 'сорока'?",
+    "imageUrl": "",
+    "options": [],
+    "answers": ["сорок", "40"],
+    "answerPatterns": [],
+    "tolerance": 0,
+    "explanation": "сорок(40)+'А' = сорока"
+}
