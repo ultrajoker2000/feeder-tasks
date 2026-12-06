@@ -1,1 +1,3 @@
 tasks/math_001.json
+tasks/math_002.json
+tasks/logic_001.json
